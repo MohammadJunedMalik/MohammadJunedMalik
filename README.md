@@ -11,7 +11,7 @@
 
 ##  Tech Stack
 
-*Replace the links below with the technologies you actually use. You can find more badges at [Shields.io](https://shields.io/).*
+
 
 **Languages:**
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -22,12 +22,9 @@ HTML
 CSS
 
 **Tools:**
-![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+Git
+Docker
 
-## 📈 GitHub Stats
-
-*🚨 IMPORTANT: Change `MohammadJunedMalik` in the two URLs below to your actual GitHub username for the stats to work!*
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MohammadJunedMalik&show_icons=true&theme=radical&hide_border=true" />
