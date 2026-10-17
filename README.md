@@ -1,15 +1,15 @@
-# Hi there, I'm [Mohammad Juned Malik] 👋
+# Hi there, I'm [Mohammad Juned Malik] 
 
-## 👨‍💻 About Me
+##  About Me
 
-- 🔭 I’m currently working on **[Cybersecurity Projects]**
-- 🌱 I’m currently learning **[Python, Linux , Networking and it's essentials]**
-- 👯 I’m looking to collaborate on **[Open Source Projects / App Ideas]**
-- 💬 Ask me about **[Your area of expertise, e.g., React, Python, UI/UX]**
-- 📫 How to reach me: **[junedhulk000@gmail.com]**
-- ⚡ Fun fact: **[A quirky or interesting fact about you]**
+-  I’m currently working on **[Cybersecurity Projects]**
+-  I’m currently learning **[Python, Linux , Networking and it's essentials]**
+-  I’m looking to collaborate on **[Open Source Projects / App Ideas]**
+-  Ask me about **[Your area of expertise, e.g., React, Python, UI/UX]**
+-  How to reach me: **[junedhulk000@gmail.com]**
+- ⚡Fun fact: **[A quirky or interesting fact about you]**
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 *Replace the links below with the technologies you actually use. You can find more badges at [Shields.io](https://shields.io/).*
 
