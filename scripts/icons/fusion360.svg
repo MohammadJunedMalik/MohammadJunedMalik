@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="fus-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f27222"/>
+      <stop offset="100%" stop-color="#d44d12"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="108" height="108" rx="16" fill="url(#fus-bg)"/>
+  <path d="M10 86 H118 V102 A16 16 0 0 1 102 118 H26 A16 16 0 0 1 10 102 Z" fill="#9a3106"/>
+  <path d="M44 26 H88 V40 H59 V51 H82 V64 H59 V80 H44 Z" fill="#ffffff"/>
+  <text x="64" y="109" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="21" fill="#ffffff" letter-spacing="2">FUS</text>
+</svg>

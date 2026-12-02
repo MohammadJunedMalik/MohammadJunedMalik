@@ -1,34 +1,17 @@
-# Hi there, I'm [Mohammad Juned Malik] 
+<p align="center">
+  <img src="assets/matrix-hero.gif" alt="Animated ASCII art spelling juned over falling green code" width="100%" />
+</p>
 
-##  About Me
+i'm juned. i use arch, make stuff, and keep getting curious about how things work under the hood.
 
--  I’m currently working on **[Cybersecurity Projects]**
--  I’m currently learning **[Python, Linux , Networking and it's essentials]**
--  I’m looking to collaborate on **[Open Source Projects / App Ideas]**
--  Ask me about **[Your area of expertise, e.g., React, Python, UI/UX]**
--  How to reach me: **[junedhulk000@gmail.com]**
--
+<p align="center">
+  <img src="assets/contributions.gif" alt="Animated calendar of my real public GitHub contributions from the past 30 weeks" width="100%" />
+</p>
 
-##  Tech Stack
+### things i've used
 
+<p align="center">
+  <img src="assets/stack-matrix.png" alt="Tech stack logos for Arch Linux, Python, C, C++, Java, Go, Rust, Ruby, Elixir, Godot, GDScript, TypeScript, JavaScript, Node.js, React, Next.js, Svelte, Vite, Tailwind CSS, HTML, CSS, PostgreSQL, SQLite, Redis, Docker, Git, Bash, Qt, QML, Phoenix, Blender, and Fusion 360" width="100%" />
+</p>
 
-
-**Languages:**
-JavaScript
-Python
-
-**Frontend:**
-HTML 
-CSS
-
-**Tools:**
-Git
-Docker
-
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MohammadJunedMalik&show_icons=true&theme=radical&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadJunedMalik&layout=compact&theme=radical&hide_border=true" />
-</div>
-
-
+<sub>the green squares pull from my public GitHub contributions and refresh once a day.</sub>
