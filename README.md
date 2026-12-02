@@ -5,7 +5,7 @@
 i'm juned. i use arch, make stuff, and keep getting curious about how things work under the hood.
 
 <p align="center">
-  <img src="assets/contributions.gif" alt="Animated calendar of my real public GitHub contributions from the past 30 weeks" width="100%" />
+  <img src="assets/contributions-venom.gif" alt="Animated calendar of my real public GitHub contributions from the past 30 weeks" width="100%" />
 </p>
 
 ### things i've used

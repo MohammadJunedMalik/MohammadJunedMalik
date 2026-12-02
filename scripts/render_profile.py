@@ -156,7 +156,7 @@ def main() -> None:
     total_frames = 30
     save_gif(
         [contribution_frame(calendar, i, total_frames) for i in range(total_frames)],
-        args.output_dir / "contributions.gif",
+        args.output_dir / "contributions-venom.gif",
         95,
     )
     print(f"Rendered {calendar['totalContributions']} real contributions")

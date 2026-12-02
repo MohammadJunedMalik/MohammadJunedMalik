@@ -34,7 +34,7 @@ jobs:
 
       - name: Commit changed animation
         run: |
-          git add assets/contributions.gif
+          git add assets/contributions-venom.gif
           if git diff --cached --quiet; then
             echo "No public contributions changed"
             exit 0
