@@ -1,9 +1,10 @@
-"""Render the compact Matrix-themed tech stack panel from local SVG icons."""
+"""Render the compact Venom-themed tech stack panel from local SVG icons."""
 
 from __future__ import annotations
 
 import argparse
 from io import BytesIO
+import math
 from pathlib import Path
 import subprocess
 
@@ -11,10 +12,10 @@ from PIL import Image, ImageDraw, ImageFont
 
 
 WIDTH = 680
-BG = (3, 9, 7)
-PANEL = (3, 11, 8)
-BORDER = (29, 77, 44)
-TEXT = (220, 242, 225)
+BG = (5, 7, 10)
+PANEL = (0, 0, 0)
+BORDER = (43, 52, 66)
+TEXT = (224, 232, 242)
 
 FONT_PATHS = (
     "/usr/share/fonts/liberation/LiberationSans-Regular.ttf",
@@ -51,6 +52,21 @@ def rasterize_svg(svg_path: Path, size: int) -> Image.Image:
     return icon.resize((size, size), Image.Resampling.LANCZOS)
 
 
+def draw_corner_tendrils(draw: ImageDraw.ImageDraw, height: int) -> None:
+    """Add subtle obsidian-silver corner tendril accents inside the panel margins."""
+    for strand in range(4):
+        tl_pts = []
+        br_pts = []
+        for step in range(14):
+            t = step / 13.0
+            tl_pts.append((28 + t * (44 + strand * 12), 21 + strand * 2 + math.sin(t * 4.0 + strand) * 2.0))
+            br_pts.append((WIDTH - 28 - t * (50 + strand * 14), height - 21 - strand * 2 + math.cos(t * 4.0 + strand) * 2.0))
+        shade = 24 + strand * 7
+        col = (shade, shade + 5, shade + 12)
+        draw.line(tl_pts, fill=col, width=1)
+        draw.line(br_pts, fill=col, width=1)
+
+
 def render_stack(icons_dir: Path, output_path: Path) -> None:
     cols = 4
     rows = (len(STACK_ITEMS) + cols - 1) // cols
@@ -70,6 +86,7 @@ def render_stack(icons_dir: Path, output_path: Path) -> None:
         outline=BORDER,
         width=1,
     )
+    draw_corner_tendrils(draw, height)
 
     label_font = load_font(15)
     for idx, (label, icon_file) in enumerate(STACK_ITEMS):
@@ -93,7 +110,7 @@ def main() -> None:
     root = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser()
     parser.add_argument("--icons-dir", type=Path, default=Path(__file__).resolve().parent / "icons")
-    parser.add_argument("--output", type=Path, default=root / "assets" / "stack-matrix.png")
+    parser.add_argument("--output", type=Path, default=root / "assets" / "stack-venom.png")
     args = parser.parse_args()
     render_stack(args.icons_dir, args.output)
     print(f"Rendered {len(STACK_ITEMS)} stack items to {args.output}")
