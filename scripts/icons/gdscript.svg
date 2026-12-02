@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <rect x="14" y="10" width="100" height="108" rx="14" fill="#182b3a" stroke="#478cbf" stroke-width="7"/>
-  <path d="M14 36 H114" stroke="#478cbf" stroke-width="6"/>
-  <circle cx="32" cy="23" r="4.5" fill="#478cbf"/>
-  <circle cx="48" cy="23" r="4.5" fill="#6fb0e0"/>
-  <text x="64" y="88" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="44" fill="#ffffff" letter-spacing="-1">GD</text>
-</svg>

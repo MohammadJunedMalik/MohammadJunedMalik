@@ -26,36 +26,12 @@ FONT_PATHS = (
 STACK_ITEMS = (
     ("Arch Linux", "archlinux.svg"),
     ("Python", "python.svg"),
-    ("C", "c.svg"),
-    ("C++", "cplusplus.svg"),
-    ("Java", "java.svg"),
-    ("Go", "go.svg"),
-    ("Rust", "rust.svg"),
-    ("Ruby", "ruby.svg"),
-    ("Elixir", "elixir.svg"),
-    ("Godot", "godot.svg"),
-    ("GDScript", "gdscript.svg"),
-    ("TypeScript", "typescript.svg"),
     ("JavaScript", "javascript.svg"),
-    ("Node.js", "nodejs.svg"),
-    ("React", "react.svg"),
-    ("Next.js", "nextjs.svg"),
-    ("Svelte", "svelte.svg"),
-    ("Vite", "vite.svg"),
-    ("Tailwind CSS", "tailwindcss.svg"),
     ("HTML", "html5.svg"),
     ("CSS", "css3.svg"),
-    ("PostgreSQL", "postgresql.svg"),
     ("SQLite", "sqlite.svg"),
-    ("Redis", "redis.svg"),
-    ("Docker", "docker.svg"),
-    ("Git", "git.svg"),
-    ("Bash", "bash.svg"),
-    ("Qt", "qt.svg"),
-    ("QML", "qml.svg"),
-    ("Phoenix", "phoenix.svg"),
-    ("Blender", "blender.svg"),
-    ("Fusion 360", "fusion360.svg"),
+    ("TryHackMe", "tryhackme.svg"),
+    ("Hack The Box", "hackthebox.svg"),
 )
 
 
@@ -79,8 +55,8 @@ def render_stack(icons_dir: Path, output_path: Path) -> None:
     cols = 4
     rows = (len(STACK_ITEMS) + cols - 1) // cols
     pad_x = 34
-    pad_y = 32
-    row_h = 44
+    pad_y = 30
+    row_h = 46
     icon_size = 26
     col_w = (WIDTH - pad_x * 2) // cols
     height = pad_y * 2 + rows * row_h
